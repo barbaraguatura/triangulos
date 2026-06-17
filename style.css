@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    background: #f4f7fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+header{
+    background: linear-gradient(135deg,#ffdd9d,#ff6ec7);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 1.1rem;
+}
+
+nav{
+    background: #cc0085;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav ul li{
+    margin: 10px;
+    color:#cc0085
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    background: white;
+    color: #ff00a2;
+    border-radius: 5px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 40px;
+}
+
+.card{
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0px 4px 15px rgb(255, 121, 197);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card h2{
+    color: #ff8800;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.card img{
+    width: 100%;
+    height: 500px;
+    border-radius: 30px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.card ul{
+    margin-left: 20px;
+}
+
+.card li{
+    margin-bottom: 8px;
+}
+
+footer{
+    background: #ff69aa;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2{
+    margin-bottom: 20px;
+}
+
+form{
+    max-width: 500px;
+    margin: auto;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+}
+
+textarea{
+    height: 120px;
+    resize: none;
+}
+
+button{
+    background: #ff8f26;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+
+
+@media (max-width: 992px){
+
+    .container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px){
+
+    header h1{
+        font-size: 2rem;
+    }
+
+    .container{
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+}
